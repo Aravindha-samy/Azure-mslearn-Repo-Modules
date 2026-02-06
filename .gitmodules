@@ -40,3 +40,6 @@
 [submodule "mslearn-generative-ai"]
 	path = mslearn-generative-ai
 	url = https://github.com/MicrosoftLearning/mslearn-generative-ai.git
+[submodule "mslearn-openai"]
+	path = mslearn-openai
+	url = https://github.com/MicrosoftLearning/mslearn-openai.git
