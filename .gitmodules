@@ -1,0 +1,42 @@
+[submodule "mslearn-ai-fundamentals"]
+	path = mslearn-ai-fundamentals
+	url = https://github.com/MicrosoftLearning/mslearn-ai-fundamentals.git
+[submodule "mslearn-azure-ai"]
+	path = mslearn-azure-ai
+	url = https://github.com/MicrosoftLearning/mslearn-azure-ai.git
+[submodule "mslearn-ai-agents"]
+	path = mslearn-ai-agents
+	url = https://github.com/MicrosoftLearning/mslearn-ai-agents.git
+[submodule "mslearn-knowledge-mining"]
+	path = mslearn-knowledge-mining
+	url = https://github.com/MicrosoftLearning/mslearn-knowledge-mining.git
+[submodule "mslearn-ai-semantic-kernel"]
+	path = mslearn-ai-semantic-kernel
+	url = https://github.com/MicrosoftLearning/mslearn-ai-semantic-kernel.git
+[submodule "mslearn-ai-language"]
+	path = mslearn-ai-language
+	url = https://github.com/MicrosoftLearning/mslearn-ai-language.git
+[submodule "mslearn-ai-concepts"]
+	path = mslearn-ai-concepts
+	url = https://github.com/MicrosoftLearning/mslearn-ai-concepts.git
+[submodule "mslearn-ai-vision"]
+	path = mslearn-ai-vision
+	url = https://github.com/MicrosoftLearning/mslearn-ai-vision.git
+[submodule "mslearn-ai-information-extraction"]
+	path = mslearn-ai-information-extraction
+	url = https://github.com/MicrosoftLearning/mslearn-ai-information-extraction.git
+[submodule "mslearn-ai-sims"]
+	path = mslearn-ai-sims
+	url = https://github.com/MicrosoftLearning/mslearn-ai-sims.git
+[submodule "mslearn-ai-document-intelligence"]
+	path = mslearn-ai-document-intelligence
+	url = https://github.com/MicrosoftLearning/mslearn-ai-document-intelligence.git
+[submodule "mslearn-ai-studio"]
+	path = mslearn-ai-studio
+	url = https://github.com/MicrosoftLearning/mslearn-ai-studio.git
+[submodule "mslearn-ai-services"]
+	path = mslearn-ai-services
+	url = https://github.com/MicrosoftLearning/mslearn-ai-services.git
+[submodule "mslearn-generative-ai"]
+	path = mslearn-generative-ai
+	url = https://github.com/MicrosoftLearning/mslearn-generative-ai.git
